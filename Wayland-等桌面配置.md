@@ -2,7 +2,7 @@
 
 便携屏分辨率 1920x1280，现有 Modes 没有这个选项
 
-### 1. 修改 grub
+**1. 修改 grub** (Optional)
 
 ```diff
 +GRUB_GFXMODE=1920x1280x32
@@ -10,7 +10,7 @@
 
 `grub-mkconfig` 生成对应文件重启略
 
-### 2. 使用 wlr-randr 自定义 mode
+**2. 使用 wlr-randr 自定义 mode**
 
 ```bash
 wlr-randr --output HDMI-A-1 --custom-mode 1920x1280 --scale 2
